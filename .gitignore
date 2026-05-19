@@ -1,0 +1,17 @@
+# Секреты — там лежит NEXUS_PASSWORD
+.env
+
+# Собранные артефакты
+rpms/
+*.rpm
+
+# Логи сборок
+build.log
+*.log
+
+# Редакторы / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
